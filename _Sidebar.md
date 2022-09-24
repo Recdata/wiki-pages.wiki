@@ -1,0 +1,1 @@
+![logo stargazers](logo_stargazers.svg)
