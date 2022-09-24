@@ -1,1 +1,1 @@
-![logo stargazers](logo_stargazers.svg)
+![logo stargazers](images/logo_stargazers.svg)
